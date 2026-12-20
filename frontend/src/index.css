@@ -1,0 +1,37 @@
+@import "maplibre-gl/dist/maplibre-gl.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+  }
+}
+
+/* Hatched badge pattern for No Travel accessibility */
+.badge-no-travel {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #5b1a6b,
+    #5b1a6b 6px,
+    #451252 6px,
+    #451252 12px
+  );
+}
+
+.maplibregl-popup-content {
+  padding: 0 !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.18) !important;
+}
+
+.maplibregl-popup-close-button {
+  font-size: 18px;
+  padding: 4px 8px;
+  color: #475569;
+}
